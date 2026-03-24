@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jameel Abu Amouna · data scientist</title>
+    <!-- Tailwind + custom dark/neon blue palette -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <meta name="description" content="Jameel Fathi - Data Scientist and Machine Learning Engineer from Gaza specializing in AI, analytics and big data.">
+    <meta name="keywords" content="Data Scientist, Machine Learning, Python, AI, Gaza">
+    <meta name="author" content="Jameel Fathi">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased text-gray-200 p-0 m-0">
+
+    <!-- ===== FIXED NAVIGATION BAR (links to sections) ===== -->
+    <nav class="nav-blur fixed top-0 left-0 w-full z-50 py-3 px-4 md:px-8 flex flex-wrap items-center justify-between gap-2">
+        <div class="text-white font-bold text-lg flex items-center gap-2">
+        <i class="fas fa-chart-line text-[#38bdf8]"></i> Jameel Abu Amouna
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-1 md:gap-2">
+        <a href="#home" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-home mr-1"></i>Home</a>
+        <a href="#skills-tech" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-microchip mr-1"></i>Tech</a>
+        <a href="#skills-nontech" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-handshake mr-1"></i>Non‑tech</a>
+        <a href="#education" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-graduation-cap mr-1"></i>Education</a>
+        <a href="#projects" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-briefcase mr-1"></i>Projects</a>
+        <a href="#contact" class="nav-link text-sm text-gray-200 hover:text-white"><i class="fas fa-paper-plane mr-1"></i>Contact</a>
+        </div>
+    </nav>
+    <!-- spacer for fixed navbar -->
+    <div class="h-20"></div>
+
+    <!-- main container – dark card with side padding -->
+    <main class="max-w-6xl mx-auto card-dark p-6 md:p-10 neon-border shadow-2xl mb-8">
+
+        <!-- === HERO (home section) === -->
+        <section id="home" class="scroll-mt-24 flex flex-col lg:flex-row lg:items-center justify-between gap-8 border-b border-[#1e3a8a] pb-10 mb-8">
+        <div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight">
+            <span class="glow-text">Jameel Abu Amouna</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-[#9ab9ff] mt-2 flex flex-wrap items-center gap-3">
+            <i class="fas fa-chart-line text-[#3b82f6]"></i> Data Scientist · Analyst 
+            <span class="bg-[#1e3a8a] px-4 py-1 rounded-full text-sm border border-[#3b82f6] shadow-sm">🇵🇸 Gaza</span>
+            </p>
+            <p class="text-gray-300 max-w-xl mt-5 text-base md:text-lg leading-relaxed">
+            A <span class="text-[#38bdf8] font-semibold">Skillful Data Scientist</span> with a passion for machine learning, deep analytics, and building systems that matter. 
+            I transform raw data into decisions and code like the wind.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 mt-8">
+            <a href="#projects" class="btn-neon font-medium px-7 py-3 rounded-full text-sm flex items-center gap-2"><i class="fas fa-robot"></i> View projects</a>
+            <!--<a href="#" class="btn-outline-neon font-medium px-7 py-3 rounded-full text-sm flex items-center gap-2 bg-[#0f1a2f]/50"><i class="fas fa-file-alt"></i> Download CV</a>-->
+            <span class="text-xs text-[#6f8fc0] flex items-center gap-1"><i class="fas fa-map-pin"></i> based in Gaza, available worldwide</span>
+            </div>
+        </div>
+        <!-- avatar with dark neon -->
+        <div class="relative flex-shrink-0 mx-auto lg:mx-0">
+            <div class="w-40 h-40 md:w-52 md:h-52 rounded-full bg-gradient-to-br from-[#0f2b5c] to-[#030b1a] flex items-center justify-center border-2 border-[#3b82f6] shadow-[0_0_30px_#1e3a8a]">
+            <span class="text-7xl drop-shadow-2xl">👨‍💻🧠</span>
+            </div>
+            <div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 bg-[#1e3a8a] text-white px-4 py-1 rounded-full text-xs border border-[#38bdf8] whitespace-nowrap">✨ 1+ years of learning</div>
+        </div>
+        </section>
+
+        <!-- === TECHNICAL SKILLS (separated, with clickable badges) === -->
+        <section id="skills-tech" class="scroll-mt-24 mb-12">
+        <div class="flex items-center gap-3 mb-6">
+            <i class="fas fa-microchip text-2xl text-[#3b82f6]"></i>
+            <h2 class="text-2xl md:text-3xl font-semibold text-white">⚙️ Technical <span class="text-[#38bdf8]">skills</span></h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- tech skill 1 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fab fa-python"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">Python</span><span class="text-[#38bdf8]">95%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:95%"></div></div>
+            </div>
+            </div>
+            <!-- tech skill 2 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fas fa-database"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">SQL</span><span class="text-[#38bdf8]">80%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:80%"></div></div>
+            </div>
+            </div>
+            <!-- tech skill 3 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fas fa-robot"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">ML (Scikit, XGB)</span><span class="text-[#38bdf8]">30%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:30%"></div></div>
+            </div>
+            </div>
+            <!-- tech skill 4 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fas fa-fire"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">Statistics</span><span class="text-[#38bdf8]">56%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:56%"></div></div>
+            </div>
+            </div>
+            <!-- tech skill 5 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fas fa-chart-pie"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">PowerBI</span><span class="text-[#38bdf8]">40%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:40%"></div></div>
+            </div>
+            </div>
+            <!-- tech skill 6 -->
+            <div class="skill-tech p-5 flex items-center gap-4 hover:shadow-[0_0_15px_#2563eb] transition">
+            <div class="w-10 h-10 bg-[#1e3a8a] rounded-full flex items-center justify-center text-[#9ac8ff] text-xl"><i class="fas fa-cloud"></i></div>
+            <div class="flex-1">
+                <div class="flex justify-between"><span class="font-semibold text-white">Problem solving</span><span class="text-[#38bdf8]">82%</span></div>
+                <div class="w-full bg-[#1e2b4a] h-2 rounded-full mt-1"><div class="bg-[#3b82f6] h-2 rounded-full" style="width:82%"></div></div>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- === NON-TECHNICAL SKILLS (separated, clickable badges) === -->
+        <section id="skills-nontech" class="scroll-mt-24 mb-12">
+        <div class="flex items-center gap-3 mb-6">
+            <i class="fas fa-handshake text-2xl text-[#38bdf8]"></i>
+            <h2 class="text-2xl md:text-3xl font-semibold text-white">🤝 Non‑technical <span class="text-[#38bdf8]">strengths</span></h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <!-- each non-tech as clickable badge (wide) -->
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-comments text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Communication</span></div>
+            <!--<div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-lightbulb text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Problem solving</span></div>-->
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-users text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Team leadership</span></div>
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-clock text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Agile / Scrum</span></div>
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-chart-line text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Storytelling</span></div>
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-globe text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Cross-cultural</span></div>
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-brain text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Critical thinking</span></div>
+            <div class="skill-nontech p-4 text-center hover:scale-105 transition cursor-pointer badge-click"><i class="fas fa-pen-fancy text-2xl text-[#38bdf8] mb-2"></i><span class="block text-sm">Technical writing</span></div>
+        </div>
+        </section>
+
+        <!-- === EDUCATION (with Gaza context, badges clickable) === -->
+        <section id="education" class="scroll-mt-24 mb-12 border-t border-[#1e3a8a] pt-8">
+        <div class="flex items-center gap-3 mb-6">
+            <i class="fas fa-graduation-cap text-2xl text-[#3b82f6]"></i>
+            <h2 class="text-2xl md:text-3xl font-semibold text-white">📚 Learning & certificates</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- each edu card contains clickable badges (degree as "badge-wide") -->
+            <div class="bg-[#0f172a] p-6 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] transition">
+            <div class="flex items-start gap-4">
+                <div class="contact-icon-neon w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fas fa-chart-line"></i></div>
+                <div>
+                <h3 class="font-bold text-xl text-white">Data Science Track</h3>
+                <p class="text-[#38bdf8]">DataCamp (2025–2026)</p>
+                <p class="text-gray-400 text-sm mt-2">gaining hands-on proficiency in Python programming, Data Manipulation</p>
+                <div class="flex gap-2 mt-3"><span class="badge-neon badge-wide text-xs badge-click"><a href="https://drive.google.com/file/d/1tdAjbhQhP4XYnOcNXN-s0Fadm4molMT4/view?usp=drive_link"> Show certificate </a></span></div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#0f172a] p-6 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] transition">
+            <div class="flex items-start gap-4">
+                <div class="contact-icon-neon w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fas fa-university"></i></div>
+                <div>
+                <h3 class="font-bold text-xl text-white">CS50x 2025</h3>
+                <p class="text-[#38bdf8]">Harvard University (online course)</p>
+                <p class="text-gray-400 text-sm mt-2"> introduction to the intellectual enterprises of computer science and the art of programming</p>
+                <div class="flex gap-2 mt-3"><span class="badge-neon badge-wide text-xs badge-click"><a href="https://drive.google.com/file/d/19DbtnrjJl_1vAgWKoI8Udk6SifecmILg/view?usp=drive_link"> Show certificate </a></span></div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#0f172a] p-6 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] transition md:col-span-2 md:w-1/2">
+            <div class="flex items-start gap-4">
+                <div class="contact-icon-neon w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fas fa-certificate"></i></div>
+                <div>
+                <h3 class="font-bold text-xl text-white">Data Analyst in Python</h3>
+                <p class="text-[#38bdf8]">DataCamp (2025–2026)</p>
+                <p class="text-gray-400 text-sm mt-2">specializations covering ML, TensorFlow, data analysis.</p>
+                <div class="flex gap-2 mt-3 flex-wrap"><span class="badge-neon badge-wide text-xs badge-click"><a href="https://drive.google.com/file/d/18_wHGPsI-wQ1c6_k7eU9Uuj3Hzvp1d2r/view?usp=drive_link">Data analysis</a></span><span class="badge-neon badge-wide text-xs badge-click"><a href="https://drive.google.com/file/d/15d1lt5_YasFDHkvGG6rw9_UF6SZ3hV3H/view?usp=drive_link">Data Visualization</a></span><span class="badge-neon badge-wide text-xs badge-click"><a href="https://drive.google.com/file/d/1oF387DimPjbcIqFkZ0b06HmEaA_I-F0V/view?usp=drive_link">Pandas</a></span></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </section>
+
+        <!-- === PROJECTS (variety, with clickable badges) === -->
+        <section id="projects" class="scroll-mt-24 mb-12 border-t border-[#1e3a8a] pt-8">
+        <div class="flex items-center gap-3 mb-6">
+            <i class="fas fa-briefcase text-2xl text-[#3b82f6]"></i>
+            <h2 class="text-2xl md:text-3xl font-semibold text-white">🚀 Impact projects</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- project 1 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-credit-card text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white flex items-center gap-2">Predicting Movie Rental Duration <span class="text-xs bg-[#2563eb] px-2 py-0.5 rounded-full">XGBoost</span></h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">Build a regression model for DVD rental firm to predict movie rental duration</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Python</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Pandas</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">numpy</span>
+            </div>
+            </div>
+            <!-- project 2 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-notes-medical text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white">Hypothesis Testing with Men's and Women's Soccer Matches</h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">Perform a Hypothesis test to determine if more goals are scored in women's soccer matches than in men's</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Pandas</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Plotly</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">SQL</span>
+            </div>
+            </div>
+            <!-- project 3 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-robot text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white">clustering Antarctic Penguin Species</h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">Arctic Penguin Exploration: Unravelling Clusters in the lcy Domain with K-means clustering</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Python</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">ML</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">clustering</span>
+            </div>
+            </div>
+            <!-- project 4 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-chart-line text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white">Visualizing the History of Nobel Prize Winners</h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">The Nobel Prize is awarded yearly to scientists and scholars in chemistry, literature, physics, medicine, economics, and peace, with the first prize awarded in 1901. Are there any biases in the way the honors are awarded? Use your data manipulation and visualization skills to explore the history of this coveted prize.</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Data Visualization</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Seaborn</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Data Manipulation</span>
+            </div>
+            </div>
+            <!-- project 5 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-database text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white">Predictive Modeling for Agriculture</h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">This project focuses on helping a farmer select the most suitable crop based on soil conditions. Due to limited resources, only one soil feature (Nitrogen, Phosphorus, Potassium, or pH) can be measured. The goal is to apply feature selection techniques to identify which single feature has the highest impact on accurately predicting the best crop.</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Supervised Learning</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">scikit-learn</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">python</span>
+            </div>
+            </div>
+            <!-- project 6 -->
+            <div class="project-card p-6 flex flex-col">
+            <div class="w-12 h-12 bg-[#1e3a8a] rounded-xl flex items-center justify-center text-2xl mb-4"><i class="fas fa-chart-pie text-[#9ac8ff]"></i></div>
+            <h3 class="text-xl font-bold text-white">Exploring NYC Public School Test Result Scores</h3>
+            <p class="text-gray-400 text-sm mt-2 mb-3">Every year, school test results impact the college admissions fate of millions of students.
+In this project, you will use standardized test performance data from NYC's public schools to identify the schools with top math results, look at how performance varies by borough, and find the city's top ten performing schools!</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Data Manipulation</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Pandas</span>
+                <span class="badge-neon badge-click text-xs px-4 py-2 rounded-full">Python</span>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- === CONTACT ME (with clickable contact chips) === -->
+        <section id="contact" class="scroll-mt-24 border-t border-[#1e3a8a] pt-10">
+        <div class="flex items-center gap-3 mb-8">
+            <i class="fas fa-paper-plane text-2xl text-[#3b82f6]"></i>
+            <h2 class="text-2xl md:text-3xl font-semibold text-white">📬 Contact <span class="text-[#38bdf8]">Jameel</span></h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- email badge (clickable) -->
+            <a href="mailto:jameelamouna@hotmail.com" class="bg-[#0f172a] p-5 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] flex items-center gap-4 transition cursor-pointer">
+            <div class="contact-icon-neon w-12 h-12 rounded-full flex items-center justify-center text-xl"><i class="fas fa-envelope"></i></div>
+            <div><h3 class="font-medium text-white">Email</h3><p class="text-sm text-[#9ac8ff]">jameelamouna</p></div>
+            </a>
+            <!-- phone (clickable) -->
+            <a href="https://wa.me/972599981570" class="bg-[#0f172a] p-5 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] flex items-center gap-4 transition cursor-pointer">
+            <div class="contact-icon-neon w-12 h-12 rounded-full flex items-center justify-center text-xl"><i class="fas fa-phone-alt"></i></div>
+            <div><h3 class="font-medium text-white">Signal/WhatsApp</h3><p class="text-sm text-[#9ac8ff]">+972 59 998 1570</p></div>
+            </a>
+            <!-- github (clickable) -->
+            <a href="https://github.com/jameelfathi" class="bg-[#0f172a] p-5 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] flex items-center gap-4 transition cursor-pointer">
+            <div class="contact-icon-neon w-12 h-12 rounded-full flex items-center justify-center text-xl"><i class="fab fa-github"></i></div>
+            <div><h3 class="font-medium text-white">GitHub</h3><p class="text-sm text-[#9ac8ff]">jameelfathi</p></div>
+            </a>
+            <!-- linkedin (clickable) -->
+            <a href="https://www.linkedin.com/in/jameel-abu-amouna-1258a1359?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="bg-[#0f172a] p-5 rounded-2xl border border-[#1e3a8a] hover:border-[#3b82f6] flex items-center gap-4 transition cursor-pointer">
+            <div class="contact-icon-neon w-12 h-12 rounded-full flex items-center justify-center text-xl"><i class="fab fa-linkedin"></i></div>
+            <div><h3 class="font-medium text-white">LinkedIn</h3><p class="text-sm text-[#9ac8ff]">Jameel Abu Amouna</p></div>
+            </a>
+        </div>
+        <!-- quick message form (button stays, no need to make it a link) -->
+        <div class="mt-8 bg-[#0b1322] p-6 md:p-8 rounded-3xl border border-[#1e3a8a] shadow-inner">
+            <h3 class="text-xl font-medium text-white mb-5 flex items-center gap-2"><i class="fas fa-feather-alt text-[#38bdf8]"></i> Send a direct message</h3>
+            <form class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <input type="text" placeholder="Your name" class="bg-[#0f172a] border border-[#1e3a8a] rounded-full px-6 py-3 text-sm text-white focus:ring-2 focus:ring-[#3b82f6] outline-none placeholder-[#6f8fc0]">
+            <input type="email" placeholder="Email address" class="bg-[#0f172a] border border-[#1e3a8a] rounded-full px-6 py-3 text-sm text-white focus:ring-2 focus:ring-[#3b82f6] outline-none placeholder-[#6f8fc0]">
+            <textarea placeholder="Your message..." rows="2" class="bg-[#0f172a] border border-[#1e3a8a] rounded-2xl px-6 py-3 text-sm text-white focus:ring-2 focus:ring-[#3b82f6] outline-none sm:col-span-2 placeholder-[#6f8fc0]"></textarea>
+            <button class="btn-neon font-medium px-8 py-3 rounded-full text-sm flex items-center justify-center gap-2 w-fit sm:col-span-2">
+                <i class="fas fa-paper-plane"></i> Send message
+            </button>
+            </form>
+        </div>
+        </section>
+
+        <!-- footer -->
+        <div class="footer-neon text-sm flex flex-col sm:flex-row justify-between items-center mt-10 pt-6 gap-2">
+        <span>© 2025 Jameel Fathi — from Gaza, with resilience <i class="fas fa-heart text-[#38bdf8] ml-1"></i></span>
+        <span class="flex gap-4 text-lg"><i class="fab fa-python text-[#3b82f6]"></i> <i class="fas fa-chart-line text-[#38bdf8]"></i> <i class="fas fa-brain text-[#3b82f6]"></i></span>
+        </div>
+    </main>
+
+    <!-- floating resilience symbol (clickable maybe) -->
+    <a href="#" class="fixed bottom-6 right-6 bg-[#111827] border border-[#3b82f6] shadow-[0_0_15px_#1e3a8a] rounded-full px-5 py-3 text-sm font-medium flex items-center gap-2 text-white hover:bg-[#1e3a8a] transition cursor-pointer">
+        <i class="fas fa-hand-holding-heart text-[#38bdf8]"></i> support Gaza
+    </a>
+    <script>
+    ScrollReveal().reveal('.project-card',{
+    distance:'40px',
+    duration:800,
+    origin:'bottom',
+    interval:100
+    })
+    </script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script>
+    ScrollReveal().reveal('.project-card',{
+    distance:'40px',
+    duration:800,
+    origin:'bottom',
+    interval:100
+    })
+    </script>
+</body>
+</html>

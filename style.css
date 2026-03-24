@@ -1,0 +1,143 @@
+        /* dark · neon · premium data science vibe */
+        html{ 
+            scroll-behavior: smooth; 
+        }
+
+        body{
+            background: #0a0f1e;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif; 
+        }
+
+        body{
+            background:
+            radial-gradient(circle at 20% 20%, rgba(59,130,246,.12), transparent 40%),
+            radial-gradient(circle at 80% 30%, rgba(56,189,248,.12), transparent 40%),
+            #0a0f1e;
+        }
+        
+        .glow-text{ 
+            text-shadow: 0 0 8px #3b82f6, 0 0 16px #1e3a8a; 
+        }
+
+        .neon-border{
+            box-shadow: 0 0 2px #3b82f6, 0 0 10px #2563eb; 
+        }
+
+        .card-dark{
+            background: #111827; 
+            border: 1px solid #1e3a8a; 
+            border-radius: 2rem; 
+            backdrop-filter: blur(4px); 
+        }
+
+        .skill-tech{
+            background: #0f172a; 
+            border-left: 4px solid #3b82f6; 
+            border-radius: 1rem; 
+        }
+
+        .skill-nontech{ 
+            background: #0f172a; 
+            border-left: 4px solid #38bdf8; 
+            border-radius: 1rem; 
+        }
+
+        .btn-neon{
+            background: #1e3a8a; 
+            color: white; 
+            border: 1px solid #3b82f6; 
+            box-shadow: 0 0 10px #2563eb; 
+            transition: all 0.2s; 
+        }
+
+        .btn-neon:hover{
+            background: #2563eb; 
+            box-shadow: 0 0 18px #3b82f6; 
+            transform: scale(1.02); 
+        }
+
+        .btn-outline-neon{
+            border: 1px solid #3b82f6; 
+            color: #b1d0ff; 
+            background: transparent; 
+        }
+
+        .btn-outline-neon:hover{
+            background: #1e2b4a; 
+            border-color: #38bdf8; 
+            color: white; box-shadow: 0 0 12px #3b82f6; 
+        }
+
+        .badge-neon{
+            background: #0f1a2f; 
+            color: #9ac8ff; 
+            border: 1px solid #2563eb; 
+        }
+
+        .project-card{
+            transition: all .35s ease;
+        }
+
+        .project-card:hover{
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(59,130,246,.35);
+        }
+
+        .contact-icon-neon{
+            background: #1e2a47; 
+            color: #8bb9ff; 
+            border: 1px solid #3b82f6; 
+        }
+
+        .footer-neon{
+            border-top: 1px solid #1e3a8a; 
+            color: #6f8fc0; 
+        }
+
+        /* navbar style */
+        .nav-blur{
+            background: rgba(10, 15, 30, 0.85); 
+            backdrop-filter: blur(12px); 
+            border-bottom: 1px solid #1e3a8a; 
+        }
+        
+        .nav-link{
+            transition: 0.2s; 
+            border-radius: 2rem; 
+            padding: 0.5rem 1.2rem; 
+        }
+
+        .nav-link:hover{
+            background: #1e3a8a; 
+            color: white; 
+            box-shadow: 0 0 12px #2563eb; 
+        }
+
+        /* clickable badges */
+        .badge-click{
+            cursor: pointer; 
+            transition: 0.1s; 
+            display: inline-block; 
+        }
+
+        .badge-click:hover{
+            background: #2563eb !important; 
+            color: white !important; 
+            border-color: #38bdf8 !important; 
+            transform: scale(1.02); 
+        }
+
+        /* width adjustment for badges (wider) */
+        .badge-wide{
+            padding: 0.5rem 1.5rem; 
+            font-weight: 500; 
+        }
+
+        /* responsive tweaks */
+        @media (max-width: 640px){
+            .nav-link{
+                padding: 0.3rem 0.8rem;
+                font-size: 0.8rem; 
+            } 
+        }
+        
